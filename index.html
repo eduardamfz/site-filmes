@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Good Movie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Good Movie</h1>
+    </header>
+    <main>
+        <div>
+            <p>Bem vindos ao Universo Cinematográfico!<br>
+                O objetivo deste site é ser o seu guia definitivo pela história, técnica e futuro da narrativa
+                audiovisual.
+                Navegamos pelas profundezas da História do Cinema, revisitando os pioneiros e os movimentos que moldaram a
+                sétima arte. Damos um close na Evolução dos Efeitos Especiais, desde as ilusões mecânicas até as mais
+                complexas criações em computação gráfica(CGI), mostrando como a tecnologia transformou o impossível em
+                realidade na tela.</p>
+            <ul class="links">
+                <li><a href="historia_cinema.html" target="_blank">saiba mais</a></li>
+            </ul>
+            <p>Mas não paramos no passado. Mergulhamos na revolução da Era do Streaming e o impacto cultural das Séries
+                de TV e serviços de Streaming. Exploramos como os Streamings redefiniram o consumo de mídia,
+                democratizando o acesso a histórias de todos os cantos do mundo e elevando a televisão a um novo patamar
+                de excelência narrativa.
+                Aqui, a curiosidade encontra a análise aprofundada. Junte-se a nós para celebrar a magia da tela,
+                entender sua evolução e debater os caminhos que o entretenimento visual está tomando.</p>
+            <ul class="links">
+                <li><a href="series_streaming.html" target="_blank">saiba mais</a></li>
+            </ul>
+        </div>
+        <section id="contato" style="margin-top: 40px;">
+            <h2>Contato via WhatsApp</h2>
+
+            <form>
+                <label for="nome">Nome:</label><br>
+                <input type="text" id="nome" placeholder="Seu nome"><br><br>
+
+                <label for="telefone">Telefone (com DDD):</label><br>
+                <input type="text" id="telefone" placeholder="81912345678"><br><br>
+
+                <label for="mensagem">Mensagem:</label><br>
+                <textarea id="mensagem" placeholder="Escreva sua mensagem"></textarea><br><br>
+
+                <button type="button" onclick="enviarWhatsApp()">Enviar pelo WhatsApp</button>
+            </form>
+        </section>
+    </main>
+    <footer class="footer">
+        <ul class="footer-links">
+            <li>
+                <a href="https://portal.unicap.br/" target="_blank">Unicap</a>
+            </li>
+        </ul>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

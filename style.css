@@ -1,0 +1,63 @@
+:root{
+    --primary-color: #8ab4f8; /* Cor primária (azul claro) */
+    --secondary-color: #af1820; /* Cor secundária (cinza claro) */
+    --tertiary-color: #9aa0a6; /* Cor terciária (cinza médio) */
+    --bg-color: #202124; /* Cor de fundo (cinza escuro) */
+}
+header{
+    text-align: center;
+}
+p{
+    font-size: 22px;
+    margin-bottom: 0.5rem; /* reduz a margem inferior dos parágrafos */
+}
+main {
+    overflow-y: scroll; /* adiciona uma barra de rolagem vertical se o conteúdo for extenso*/
+    max-width: 80rem; /* largura máxima do conteúdo principal */
+    margin: 0 auto; /* centraliza o conteúdo principal horizontalmente */
+    margin-top: 2rem; /* margem no topo */
+    height: calc(100vh - 10rem - 4rem); /* calcula a altura para preencher o espaço restante da tela */
+}
+.links{
+    list-style: none;
+}
+/* seleciona um .links que vem imediatamente depois de um p */
+p + .links {
+    margin-top: 0; /* remove a margem do topo para aproximar o link do parágrafo */
+    padding-left: 0; /* remove o padding padrão da lista */
+}
+.links a {
+    text-decoration: none;
+}
+.footer{
+ list-style: none; /* remove os marcadores da lista */
+    display: flex; /* habilita o layout flexbox */
+    flex-wrap: wrap; /* permite que os itens quebrem para a próxima linha */
+    justify-content: center; /* centraliza os itens horizontalmente */
+    gap: 15px; /* espaçamento entre os links */
+    text-decoration: none;
+}
+.footer-links{
+ list-style: none; /* remove os marcadores da lista */
+    display: flex; /* habilita o layout flexbox */
+    flex-wrap: wrap; /* permite que os itens quebrem para a próxima linha */
+    justify-content: center; /* centraliza os itens horizontalmente */
+    gap: 15px; /* espaçamento entre os links */
+}
+.footer-links a {
+    color: var(--bg-color); /* cor do link */
+    text-decoration: none; /* remove o sublinhado */
+    transition: color 0.2s; /* transição suave para a cor */
+}
+.footer-links a:hover {
+    color: var(--secondary-color); /* Muda a cor do link ao passar o mouse */
+}
+.era-s{
+    display: flex;
+    gap: 20px;
+}
+.era-st{
+    width: 45%;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
